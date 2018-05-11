@@ -15,15 +15,16 @@ MarketAdapter  CTP行情适配器类，实现IMarketApi接口
 
 **交易接口简单示例**
 
-`string brokerID = "9999";`
-`string frontAddr = "tcp://218.202.237.33:10002";`
-`TradeAdapter adapter = new TradeAdapter();`
-`adapter.Connect(new DataCallback((DataResult result) =>`
-`{`
-    `if (result.IsSuccess)`
-    `{`
-        `//登录操作`
-    `}`
-`}, brokerID, frontAddr);`
+```string brokerID = "9999";
+string frontAddr = "tcp://218.202.237.33:10002";
+TradeAdapter adapter = new TradeAdapter();
+adapter.Connect(new DataCallback((DataResult result) =>
+{
+    if (result.IsSuccess)
+    {
+        //登录操作
+    }
+}, brokerID, frontAddr);```
+
 
 测试帐号可以自行到http://www.simnow.com.cn/注册，为了保证测试用例能够正常运行，请勿修改其中的帐号密码。
