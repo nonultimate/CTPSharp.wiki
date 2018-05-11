@@ -24,7 +24,7 @@ adapter.Connect(new DataCallback((DataResult result) =>
     {
         //登录操作
     }
-}, brokerID, frontAddr);```
-
+}, brokerID, frontAddr);
+```
 
 测试帐号可以自行到http://www.simnow.com.cn/注册，为了保证测试用例能够正常运行，请勿修改其中的帐号密码。
